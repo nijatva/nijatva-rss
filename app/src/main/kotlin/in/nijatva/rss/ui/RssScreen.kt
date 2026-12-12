@@ -1,4 +1,4 @@
-package in.nijatva.rss.ui
+package `in`.nijatva.rss.ui
 
 import android.content.Intent
 import android.net.Uri
@@ -30,9 +30,9 @@ import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import in.nijatva.rss.R
-import in.nijatva.rss.data.Feed
-import in.nijatva.rss.data.Feeds
+import `in`.nijatva.rss.R
+import `in`.nijatva.rss.data.Feed
+import `in`.nijatva.rss.data.Feeds
 
 @Composable
 fun RssScreen() {
