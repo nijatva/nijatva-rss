@@ -1,4 +1,4 @@
-package in.nijatva.rss
+package `in`.nijatva.rss
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -14,8 +14,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import in.nijatva.rss.ui.NijatvaTheme
-import in.nijatva.rss.ui.RssScreen
+import `in`.nijatva.rss.ui.NijatvaTheme
+import `in`.nijatva.rss.ui.RssScreen
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
