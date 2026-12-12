@@ -1,4 +1,4 @@
-package in.nijatva.rss.ui
+package `in`.nijatva.rss.ui
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -6,7 +6,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.colorResource
-import in.nijatva.rss.R
+import `in`.nijatva.rss.R
 
 /**
  * Material3 scheme built from the nijatva-design tokens (res/values/colors.xml and
