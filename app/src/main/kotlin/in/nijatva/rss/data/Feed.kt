@@ -1,4 +1,4 @@
-package in.nijatva.rss.data
+package `in`.nijatva.rss.data
 
 import android.util.Xml
 import org.xmlpull.v1.XmlPullParser
